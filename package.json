@@ -1,0 +1,33 @@
+{
+  "private": true,
+  "name": "bolt-share",
+  "description": "Seamless cross-device link sharing with real-time WebSocket delivery and offline queue support.",
+  "version": "0.0.1",
+  "license": "MIT",
+  "type": "module",
+  "author": {
+    "name": "Your Name",
+    "email": "your@email.com",
+    "url": "https://yourwebsite.com"
+  },
+  "dependencies": {
+    "dexie": "^4.0.1",
+    "react": "^18.1.0",
+    "react-dom": "^18.1.0",
+    "socket.io-client": "^4.7.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.260",
+    "@types/react": "^18.2.64",
+    "@types/react-dom": "^18.2.21",
+    "@types/uuid": "^9.0.7",
+    "typescript": "5.3.3",
+    "extension": "^2.1.3"
+  },
+  "scripts": {
+    "dev": "extension dev",
+    "start": "extension start",
+    "build": "extension build"
+  }
+}

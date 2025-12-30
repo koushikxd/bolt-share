@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "0.0.1",
+  "name": "Bolt Share",
+  "description": "Seamless cross-device link sharing with real-time WebSocket delivery and offline queue support.",
+  "icons": {
+    "16": "images/react.png",
+    "48": "images/react.png",
+    "128": "images/react.png"
+  },
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_icon": {
+      "16": "images/react.png",
+      "48": "images/react.png",
+      "128": "images/react.png"
+    },
+    "default_title": "Bolt Share"
+  },
+  "background": {
+    "chromium:service_worker": "background.ts",
+    "firefox:scripts": ["background.ts"]
+  },
+  "permissions": [
+    "storage",
+    "notifications",
+    "contextMenus",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://localhost:3001/*",
+    "https://*/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' http://localhost:3001 ws://localhost:3001"
+  }
+}
